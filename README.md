@@ -1,4 +1,3 @@
-#music-spotify
 #Playlist optimisée en Python
 
 Comment composer la meilleure playlist possible en 60 minutes?
